@@ -43,3 +43,7 @@ Phases can also be run one by one: `python3 task0_cal.py`, `python3 task1_falses
   core boundary, which Phase 2 detects and analyses.
 * Apple chips expose no L3 (they use a System Level Cache); the report states this.
 * Do not set `LAB_QUICK=1` for real runs — it shrinks problem sizes for smoke testing only.
+
+## Additional Gustafson Scaling Practice Lab
+
+The separate four-task weak-scaling exercise is in [`gustafson-scaling-lab/`](gustafson-scaling-lab/README.md). Its README records which trials have actually run and the current completion status.
